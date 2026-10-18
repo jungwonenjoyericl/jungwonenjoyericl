@@ -1,6 +1,6 @@
 # Hi, I'm Daniel
 
-I'm a Computer Engineering student at Chalmers University of Technology with a strong interest in artificial intelligence, machine learning, and software engineering.
+I'm a Technology Information Engineering student at Chalmers University of Technology with a strong interest in artificial intelligence, machine learning, and software engineering.
 
 I enjoy building projects that help me understand how systems work in practice, from machine learning pipelines and backend logic to robotics and low-level control.
 
